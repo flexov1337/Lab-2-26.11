@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8" />
+    <title>Привет, Мир!</title>
+    <link rel="stylesheet" href="{{ STATIC_URL }}static/index.css">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <style>
+      body { background:#1abc9c; font-family: Tahoma, Arial, sans-serif; color: #333; }
+      table { border-collapse: collapse; width: 100%; border: 1px solid #000; }
+      table th, table td { padding: 6px; border: 1px solid #000; }
+      h1, h2, h3 { margin: 8px 0; }
+      h4 { margin: 4px 0; font-size: 16px; }
+      .logo { height: 30px; width: auto; display: inline-block; vertical-align: middle; }
+    </style>
+</head>
+<body>
+  <header>
+    <img src="{{ STATIC_URL }}static/img/logo.png" alt="logo" class="logo" style="height:30px;">
+    <h1>Привет, Мир!</h1>
+    <h2>Это учебный сайт — Python / Django / HTML / CSS</h2>
+    <h3>Пример разметки и статики</h3>
+  </header>
+
+  <main>
+    <section>
+      <p>Здесь есть маркированный список:</p>
+
+      <h4>Маркированный список:</h4>
+      <ul>
+        <li>Элемент 1;</li>
+        <li>Элемент 2;</li>
+        <li>Элемент 3;</li>
+        <li>Последний элемент.</li>
+      </ul>
+
+      <p>И нумерованный список:</p>
+
+      <h4>Нумерованный список:</h4>
+      <ol>
+        <li>Элемент 1;</li>
+        <li>Элемент 2;</li>
+        <li>Элемент 3;</li>
+        <li>Последний элемент.</li>
+      </ol>
+    </section>
+
+    <section>
+      <p>И даже таблица (добавлены 2 строки и 2 столбца; есть рамки):</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Столбик 1</th>
+            <th>Столбик 2</th>
+            <th>Столбик 3</th>
+            <th>Столбик 4</th>
+            <th>Столбик 5</th>
+            <th>Столбик 6</th> 
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Строка 1 Столбец 1</td>
+            <td>Строка 1 Столбец 2</td>
+            <td>Строка 1 Столбец 3</td>
+            <td>Строка 1 Столбец 4</td>
+            <td>Строка 1 Столбец 5</td>
+            <td>Строка 1 Столбец 6</td>
+          </tr>
+
+          <tr>
+            <td>Строка 2 Столбец 1</td>
+            <td>Строка 2 Столбец 2</td>
+            <td>Строка 2 Столбец 3</td>
+            <td>Строка 2 Столбец 4</td>
+            <td>Строка 2 Столбец 5</td>
+            <td>Строка 2 Столбец 6</td>
+          </tr>
+
+          <tr>
+            <td>Строка 3 Столбец 1</td>
+            <td>Строка 3 Столбец 2</td>
+            <td>Строка 3 Столбец 3</td>
+            <td>Строка 3 Столбец 4</td>
+            <td>Строка 3 Столбец 5</td>
+            <td>Строка 3 Столбец 6</td>
+          </tr>
+
+          <tr>
+            <td>Строка 4 Столбец 1</td>
+            <td>Строка 4 Столбец 2</td>
+            <td>Строка 4 Столбец 3</td>
+            <td>Строка 4 Столбец 4</td>
+            <td>Строка 4 Столбец 5</td>
+            <td>Строка 4 Столбец 6</td>
+          </tr>
+
+          <tr>
+            <td>Строка 5 Столбец 1</td>
+            <td>Строка 5 Столбец 2</td>
+            <td>Строка 5 Столбец 3</td>
+            <td>Строка 5 Столбец 4</td>
+            <td>Строка 5 Столбец 5</td>
+            <td>Строка 5 Столбец 6</td>
+          </tr>
+
+          <tr>
+            <td>Строка 6 Столбец 1</td>
+            <td>Строка 6 Столбец 2</td>
+            <td>Строка 6 Столбец 3</td>
+            <td>Строка 6 Столбец 4</td>
+            <td>Строка 6 Столбец 5</td>
+            <td>Строка 6 Столбец 6</td>
+          </tr>
+          <tr>
+            <td>Строка 7 Столбец 1</td>
+            <td>Строка 7 Столбец 2</td>
+            <td>Строка 7 Столбец 3</td>
+            <td>Строка 7 Столбец 4</td>
+            <td>Строка 7 Столбец 5</td>
+            <td>Строка 7 Столбец 6</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>
